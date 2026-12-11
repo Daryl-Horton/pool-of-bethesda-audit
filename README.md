@@ -179,4 +179,6 @@ Creator of *Pool of Bethesda* and the Geography of the Soul Audit.
 
 ## 📄 License
 
-MIT License
+All rights reserved.
+
+The source code, assessment framework, archetype definitions, branding, and associated content are the intellectual property of Daryl Horton unless otherwise stated.
