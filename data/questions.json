@@ -1,0 +1,194 @@
+[
+  {
+    "id": "MOT-01",
+    "dimension": "motivation",
+    "text": "When I pray for a miracle, my primary desire is:",
+    "weight": 1,
+    "options": [
+      {
+        "label": "To have my current pain, anxiety, or limitation removed so I can return to a state of normalcy.",
+        "value": 0
+      },
+      {
+        "label": "To be equipped with the internal strength and character to carry my current reality into my purpose.",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "MOT-02",
+    "dimension": "motivation",
+    "text": "I am most satisfied by a miracle that:",
+    "weight": 1,
+    "options": [
+      {
+        "label": "Changes my external circumstances (health, finances, social status).",
+        "value": 0
+      },
+      {
+        "label": "Changes my internal identity (perspective, endurance, obedience).",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "MOT-03",
+    "dimension": "motivation",
+    "text": "When I face a chronic limitation (health, finances, history), my primary impulse is:",
+    "weight": 1,
+    "options": [
+      {
+        "label": "To seek a way to erase the weight.",
+        "value": 0
+      },
+      {
+        "label": "To find a way to carry it into my work and service.",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "ACT-01",
+    "dimension": "activity",
+    "text": "In my spiritual life, I am primarily:",
+    "weight": 1,
+    "options": [
+      {
+        "label": "A consumer of the atmosphere. I enjoy the music, teaching, and experience.",
+        "value": 0
+      },
+      {
+        "label": "A participant in the assignment. I seek the task I am meant to do today.",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "ACT-02",
+    "dimension": "activity",
+    "text": "When I think about waiting on the Lord, it feels more like:",
+    "weight": 1,
+    "options": [
+      {
+        "label": "A season of rest while waiting for circumstances to change.",
+        "value": 0
+      },
+      {
+        "label": "A season of labor while cultivating the ground already entrusted to me.",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "ACT-03",
+    "dimension": "activity",
+    "text": "I find myself more often:",
+    "weight": 1,
+    "options": [
+      {
+        "label": "Observing the spiritual scenery and seeking belonging.",
+        "value": 0
+      },
+      {
+        "label": "Scanning for practical applications of my faith.",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "MAT-01",
+    "dimension": "maturity",
+    "text": "My spiritual habits are designed to:",
+    "weight": 1,
+    "options": [
+      {
+        "label": "Soothe and refresh me.",
+        "value": 0
+      },
+      {
+        "label": "Challenge and grow me.",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "MAT-02",
+    "dimension": "maturity",
+    "text": "When I am fed by the Word, I am looking for:",
+    "weight": 1,
+    "options": [
+      {
+        "label": "Answers to my questions and comfort for my heart.",
+        "value": 0
+      },
+      {
+        "label": "A mandate for my feet and refinement of my character.",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "MAT-03",
+    "dimension": "maturity",
+    "text": "I would describe my current spiritual growth as:",
+    "weight": 1,
+    "options": [
+      {
+        "label": "Seeking a sanctuary of safety and familiarity.",
+        "value": 0
+      },
+      {
+        "label": "Seeking transformation of identity and capacity.",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "STA-01",
+    "dimension": "stance",
+    "text": "The Church/Community is, for me, primarily:",
+    "weight": 1,
+    "options": [
+      {
+        "label": "A sanctuary where I unload burdens and find refreshment.",
+        "value": 0
+      },
+      {
+        "label": "A training ground where I am equipped to carry burdens into the world.",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "STA-02",
+    "dimension": "stance",
+    "text": "My view of my personal history (trauma, past, limitations) is:",
+    "weight": 1,
+    "options": [
+      {
+        "label": "A burden I hope will eventually disappear.",
+        "value": 0
+      },
+      {
+        "label": "A context that must be integrated into my calling.",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "id": "STA-03",
+    "dimension": "stance",
+    "text": "My view of the future is:",
+    "weight": 1,
+    "options": [
+      {
+        "label": "A destination of rest and security.",
+        "value": 0
+      },
+      {
+        "label": "A trajectory of flow, purpose, and stewardship.",
+        "value": 1
+      }
+    ]
+  }
+]
