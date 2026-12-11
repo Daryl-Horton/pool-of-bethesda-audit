@@ -41,7 +41,7 @@ from state import (
 
 st.set_page_config(
     page_title="Geography of the Soul Audit",
-    page_icon="🌿",
+    page_icon="assets/bethesda_logo.jpeg",
     layout="centered",
 )
 
@@ -125,8 +125,17 @@ def load_questions() -> list[Question]:
 
 def render_header() -> None:
 
+    st.image(
+        "assets/bethesda_logo.jpeg",
+        width=125,
+    )
+
     st.title(
-        "🌿 Geography of the Soul Audit"
+        "Geography of the Soul Audit"
+    )
+
+    st.caption(
+        "A Pool of Bethesda Spiritual Formation Assessment"
     )
 
     st.markdown(
