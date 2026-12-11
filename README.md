@@ -5,6 +5,11 @@ The Geography of the Soul Audit is a spiritual formation assessment inspired by 
 
 The audit helps participants identify their current spiritual geography, understand how closely they align with key archetypes, and discover practical next steps for growth.
 
+## 📖 From the Book to the Journey
+
+The Geography of the Soul Audit helps readers of *Pool of Bethesda* identify their current spiritual geography and explore practical next steps for growth.
+
+➡️ [Take the Assessment](https://pool-of-bethesda-audit.streamlit.app/)
 ---
 
 ## ✨ Features
