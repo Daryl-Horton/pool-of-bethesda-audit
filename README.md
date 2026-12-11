@@ -102,7 +102,7 @@ indicator_tool/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/geography-of-the-soul-audit.git
+git clone https://github.com/Daryl-Horton/pool-of-bethesda-audit.git
 
 cd geography-of-the-soul-audit
 ```
