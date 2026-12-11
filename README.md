@@ -178,7 +178,7 @@ The goal is not merely identification but movement toward purpose, stewardship, 
 
 **Daryl Horton**
 
-Creator of *Pool of Bethesda* and the Geography of the Soul Audit.
+Creator of *[Pool of Bethesda](https://link.amazon/B0da2tXOa)* and the Geography of the Soul Audit.
 
 ---
 
