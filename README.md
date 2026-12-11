@@ -9,7 +9,7 @@ The audit helps participants identify their current spiritual geography, underst
 
 The Geography of the Soul Audit helps readers of *Pool of Bethesda* identify their current spiritual geography and explore practical next steps for growth.
 
-➡️ [Take the Assessment](https://pool-of-bethesda-audit.streamlit.app/)
+🌿 [Launch the Geography of the Soul Audit](https://pool-of-bethesda-audit.streamlit.app/)
 ---
 
 ## ✨ Features
